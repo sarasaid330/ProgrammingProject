@@ -1,0 +1,1401 @@
+/* General Styling */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f8ff;
+    color: #26364a;
+    line-height: 1.6;
+}
+
+
+/* Navigation Bar */
+nav {
+    background-color: white;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+    flex-wrap: wrap;
+}
+
+nav h2 {
+    color: #174b83;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    text-decoration: none;
+    color: #26364a;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #2586d5;
+}
+
+
+/* Hero Section */
+.hero {
+    background: linear-gradient(120deg, #0b3970, #2586d5);
+    color: white;
+    text-align: center;
+    padding: 100px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 700px;
+    margin: auto;
+    margin-bottom: 25px;
+}
+
+.hero-button {
+    display: inline-block;
+    background-color: white;
+    color: #174b83;
+    padding: 12px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.hero-button:hover {
+    background-color: #e3efff;
+}
+
+
+/* General Sections */
+section {
+    padding: 60px 8%;
+}
+
+section h2 {
+    color: #174b83;
+    text-align: center;
+    margin-bottom: 25px;
+    font-size: 28px;
+}
+
+section > p {
+    max-width: 900px;
+    margin: 12px auto;
+    text-align: center;
+}
+
+
+/* Cards */
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+    margin-top: 30px;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 280px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.card h3 {
+    color: #174b83;
+    margin-bottom: 12px;
+}
+
+.card p {
+    margin-bottom: 12px;
+}
+
+.card a {
+    color: #2586d5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.card a:hover {
+    text-decoration: underline;
+}
+
+
+/* Research Question and Examples */
+.example {
+    background-color: #e5f0ff;
+    border-left: 5px solid #2586d5;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 900px;
+    margin: 25px auto;
+}
+
+
+/* AI Hierarchy Diagram */
+.hierarchy-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.hierarchy-box {
+    color: white;
+    text-align: center;
+    padding: 22px;
+    border-radius: 10px;
+    width: 75%;
+}
+
+.hierarchy-box p {
+    margin-top: 8px;
+}
+
+.ai-box {
+    background-color: #174b83;
+}
+
+.ml-box {
+    background-color: #286ba8;
+    width: 65%;
+}
+
+.dl-box {
+    background-color: #3989d6;
+    width: 55%;
+}
+
+
+/* Generative AI Box */
+.genai-box {
+    background-color: #174b83;
+    color: white;
+    padding: 22px;
+    border-radius: 10px;
+    width: 75%;
+    text-align: center;
+    margin-top: 5px;
+}
+
+.genai-box h3 {
+    margin-bottom: 10px;
+}
+
+.genai-box .diagram-note {
+    color: #dceaff;
+    font-size: 14px;
+    margin-top: 12px;
+}
+
+
+/* Diagram Arrows */
+.arrow {
+    color: #2586d5;
+    font-size: 28px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.genai-arrow p {
+    font-size: 14px;
+    font-weight: normal;
+    color: #52677d;
+    margin-top: -5px;
+}
+
+
+/* Machine Learning Diagram */
+.diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+}
+
+.diagram-box {
+    background-color: white;
+    border: 2px solid #2586d5;
+    border-radius: 10px;
+    padding: 20px;
+    width: 300px;
+    text-align: center;
+}
+
+.diagram-box h3 {
+    color: #174b83;
+}
+
+.data-split {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    flex-wrap: wrap;
+}
+
+.training-box {
+    border-color: #2586d5;
+}
+
+.testing-box {
+    border-color: #174b83;
+}
+
+.diagram-note {
+    text-align: center;
+    color: #52677d;
+}
+
+
+/* Quiz */
+.quiz-card {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    margin: 20px auto;
+    max-width: 700px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.quiz-card label {
+    display: block;
+    margin: 12px 0;
+}
+
+.quiz-card button {
+    background-color: #174b83;
+    color: white;
+    border: none;
+    padding: 10px 20px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin-top: 12px;
+}
+
+.quiz-card button:hover {
+    background-color: #2586d5;
+}
+
+
+/* Horizontal Quiz Layout */
+#quiz {
+    text-align: center;
+}
+
+#quiz .quiz-card {
+    display: inline-flex;
+    flex-direction: column;
+    vertical-align: top;
+    width: 30%;
+    min-height: 350px;
+    margin: 1%;
+    box-sizing: border-box;
+    text-align: left;
+}
+
+#quiz .quiz-card button {
+    margin-top: auto;
+}
+
+#quiz .quiz-card p {
+    margin-top: 12px;
+}
+
+
+/* References */
+#references ul {
+    max-width: 700px;
+    margin: auto;
+    padding-left: 25px;
+}
+
+#references li {
+    margin: 12px 0;
+}
+
+#references a {
+    color: #2586d5;
+}
+
+
+/* Footer */
+footer {
+    background-color: #12365c;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+
+/* Responsive Design */
+@media (max-width: 768px) {
+
+    nav {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    nav ul {
+        justify-content: center;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .hierarchy-box,
+    .ml-box,
+    .dl-box,
+    .genai-box {
+        width: 100%;
+    }
+
+    #quiz .quiz-card {
+        width: 100%;
+        min-height: 0;
+        margin: 10px 0;
+    }
+
+    .diagram-box {
+        max-width: 100%;
+    }
+}
+
+
+/* Spam Detection Steps */
+#spam .cards {
+    align-items: stretch;
+}
+
+#spam .card {
+    flex: 1 1 220px;
+    max-width: 280px;
+}
+
+.step-number {
+    display: inline-block;
+    color: #2586d5;
+    font-size: 22px;
+    font-weight: bold;
+    margin-bottom: 12px;
+}
+
+.subheading {
+    color: #174b83;
+    text-align: center;
+    margin-top: 40px;
+    margin-bottom: 15px;
+}
+
+
+/* References Section */
+#references {
+    background-color: #eaf2ff;
+}
+
+.reference-list {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.reference-item {
+    background-color: white;
+    width: 280px;
+    padding: 22px;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.reference-item h3 {
+    color: #174b83;
+    font-size: 18px;
+    margin-bottom: 10px;
+}
+
+.reference-item p {
+    margin-bottom: 15px;
+}
+
+.reference-item a {
+    color: #2586d5;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.reference-item a:hover {
+    text-decoration: underline;
+}
+
+
+/* DEEP LEARNING DIAGRAM */
+
+.dl-diagram {
+    text-align: center;
+    padding: 25px;
+    background: #f4f8ff;
+    border-radius: 12px;
+}
+
+.dl-diagram .network-layer {
+    background: #ffffff;
+    border: 2px solid #2586d5;
+    border-radius: 10px;
+    padding: 15px;
+    margin: 10px auto;
+    max-width: 350px;
+}
+
+.dl-diagram .neurons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    color: #2586d5;
+    font-size: 30px;
+}
+
+.dl-arrow {
+    color: #2586d5;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+/* DEEP LEARNING DIAGRAM */
+
+.dl-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #eaf2ff;
+    border-radius: 10px;
+}
+
+.dl-layer {
+    background-color: white;
+    border: 2px solid #2586d5;
+    border-radius: 10px;
+    padding: 20px;
+    width: 350px;
+    max-width: 100%;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.dl-layer h3 {
+    color: #174b83;
+    margin-bottom: 15px;
+}
+
+.dl-layer p {
+    margin-top: 12px;
+}
+
+.dl-neurons {
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+}
+
+.dl-neurons span {
+    width: 18px;
+    height: 18px;
+    background-color: #2586d5;
+    border-radius: 50%;
+}
+
+.dl-arrow {
+    color: #2586d5;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.dl-note {
+    background-color: #e5f0ff;
+    border-left: 5px solid #2586d5;
+    padding: 20px;
+    border-radius: 8px;
+    max-width: 900px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+/* DEEP LEARNING RESPONSIVE DESIGN */
+
+@media (max-width: 768px) {
+    .dl-diagram {
+        padding: 15px;
+    }
+
+    .dl-layer {
+        width: 100%;
+    }
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+section {
+    scroll-margin-top: 20px;
+}
+
+
+/* ================================= */
+/* TRADITIONAL VS ML PAGE */
+/* ================================= */
+
+/* Comparison Information */
+
+.comparison-info {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 1000px;
+    margin: 30px auto;
+    flex-wrap: wrap;
+}
+
+.comparison-text {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 55%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.comparison-text h3 {
+    color: #174b83;
+    margin-bottom: 12px;
+}
+
+.comparison-text p {
+    margin-bottom: 12px;
+}
+
+.comparison-highlight {
+    background: linear-gradient(120deg, #174b83, #2586d5);
+    color: white;
+    padding: 25px;
+    border-radius: 10px;
+    width: 35%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    text-align: center;
+}
+
+.comparison-highlight h3 {
+    margin-bottom: 15px;
+    color: white;
+}
+
+
+/* Comparison Table */
+
+.comparison-table-container {
+    max-width: 1000px;
+    margin: 35px auto;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.comparison-table th {
+    background-color: #174b83;
+    color: white;
+    padding: 18px;
+}
+
+.comparison-table td {
+    padding: 18px;
+    border-bottom: 1px solid #dce6f2;
+}
+
+.comparison-table tbody tr:nth-child(even) {
+    background-color: #f4f8ff;
+}
+
+.comparison-table tbody tr:hover {
+    background-color: #e5f0ff;
+}
+
+.comparison-table td:first-child {
+    color: #174b83;
+    font-weight: bold;
+}
+
+
+/* Conclusion */
+
+.comparison-conclusion {
+    background-color: #e5f0ff;
+    border-left: 5px solid #2586d5;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 900px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.comparison-conclusion p {
+    margin: 0;
+}
+
+
+/* Student Information */
+
+.comparison-student {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 500px;
+    margin: 25px auto;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+    text-align: center;
+}
+
+.comparison-student p {
+    margin: 8px 0;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .comparison-info {
+        flex-direction: column;
+    }
+
+    .comparison-text,
+    .comparison-highlight {
+        width: 100%;
+    }
+
+    .comparison-table {
+        min-width: 650px;
+    }
+
+}
+
+
+
+/* ================================= */
+/* GENERATIVE AI PAGE */
+/* ================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+.genai-page section {
+    scroll-margin-top: 25px;
+}
+
+.genai-subtitle {
+    color: #174b83;
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+
+/* Content Boxes */
+
+.genai-content-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 850px;
+    margin: 30px auto;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.genai-content-box h3 {
+    color: #174b83;
+    margin-bottom: 15px;
+}
+
+.genai-content-box ul {
+    padding-left: 25px;
+}
+
+.genai-content-box li {
+    margin-bottom: 10px;
+}
+
+
+/* Example Box */
+
+.genai-example {
+    background-color: #e5f0ff;
+    border-left: 5px solid #2586d5;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 900px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.genai-example h3 {
+    color: #174b83;
+    margin-bottom: 10px;
+}
+
+
+/* Verification Steps */
+
+.genai-steps {
+    max-width: 850px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.genai-step {
+    background-color: white;
+    padding: 18px 22px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.genai-step span {
+    background-color: #2586d5;
+    color: white;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.genai-step p {
+    margin: 0;
+}
+
+
+/* Advantages and Disadvantages */
+
+.genai-pros-cons {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 25px;
+    max-width: 950px;
+    margin: 30px auto;
+    flex-wrap: wrap;
+}
+
+.genai-pros,
+.genai-cons {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    width: 45%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.genai-pros {
+    border-top: 5px solid #2586d5;
+}
+
+.genai-cons {
+    border-top: 5px solid #174b83;
+}
+
+.genai-pros h3,
+.genai-cons h3 {
+    color: #174b83;
+    margin-bottom: 18px;
+    text-align: center;
+}
+
+.genai-pros ul,
+.genai-cons ul {
+    padding-left: 22px;
+}
+
+.genai-pros li,
+.genai-cons li {
+    margin-bottom: 12px;
+}
+
+
+/* Final Summary */
+
+.genai-summary-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 950px;
+    margin: 30px auto;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.genai-summary-box p {
+    margin-bottom: 15px;
+}
+
+.genai-summary-box p:last-child {
+    margin-bottom: 0;
+}
+
+.genai-answer {
+    background: linear-gradient(120deg, #174b83, #2586d5);
+    color: white;
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 950px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.genai-answer p {
+    margin: 0;
+}
+
+
+/* Student Information */
+
+.genai-student {
+    background-color: transparent;
+    text-align: center;
+}
+
+.genai-student h2 {
+    font-size: 32px;
+    color: #174b83;
+    margin-bottom: 30px;
+}
+
+.genai-student-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 850px;
+    margin: 0 auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.genai-student-card p {
+    font-size: 20px;
+    margin: 12px 0;
+    color: #26364a;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .genai-pros-cons {
+        flex-direction: column;
+    }
+
+    .genai-pros,
+    .genai-cons {
+        width: 100%;
+    }
+
+    .genai-step {
+        padding: 15px;
+    }
+
+    .genai-student h2 {
+        font-size: 26px;
+    }
+
+    .genai-student-card {
+        padding: 25px 15px;
+    }
+
+    .genai-student-card p {
+        font-size: 17px;
+    }
+
+}
+
+
+/* ================================= */
+/* ARTIFICIAL INTELLIGENCE PAGE */
+/* ================================= */
+
+.ai-page section {
+    scroll-margin-top: 25px;
+}
+
+.ai-subtitle {
+    color: #174b83;
+    text-align: center;
+    margin-top: 35px;
+    margin-bottom: 20px;
+}
+
+
+/* Content Box */
+
+.ai-content-box {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: 30px auto;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ai-content-box h3 {
+    color: #174b83;
+    margin-bottom: 15px;
+    text-align: center;
+}
+
+.ai-content-box p {
+    margin-bottom: 20px;
+}
+
+
+/* Traditional Programming Process */
+
+.ai-process {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    margin-top: 25px;
+}
+
+.ai-process-box {
+    background-color: #eaf2ff;
+    border: 2px solid #2586d5;
+    border-radius: 10px;
+    padding: 18px;
+    width: 300px;
+    max-width: 100%;
+    text-align: center;
+}
+
+.ai-process-box h4 {
+    color: #174b83;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+
+.ai-process-box p {
+    margin: 0;
+}
+
+.ai-process-arrow {
+    color: #2586d5;
+    font-size: 25px;
+    font-weight: bold;
+}
+
+
+/* Example Box */
+
+.ai-example {
+    background-color: #e5f0ff;
+    border-left: 5px solid #2586d5;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 900px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.ai-example h3 {
+    color: #174b83;
+    margin-bottom: 10px;
+}
+
+
+/* Spam Detection Steps */
+
+.ai-spam-steps {
+    max-width: 850px;
+    margin: 30px auto;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.ai-spam-step {
+    background-color: white;
+    padding: 18px 22px;
+    border-radius: 10px;
+    display: flex;
+    align-items: center;
+    gap: 18px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.07);
+}
+
+.ai-spam-step span {
+    background-color: #2586d5;
+    color: white;
+    width: 38px;
+    height: 38px;
+    min-width: 38px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: bold;
+}
+
+.ai-spam-step p {
+    margin: 0;
+}
+
+
+/* Email Example */
+
+.ai-email-example {
+    background-color: white;
+    padding: 25px;
+    border-radius: 10px;
+    max-width: 850px;
+    margin: 30px auto;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ai-email-example h3 {
+    color: #174b83;
+    margin-bottom: 20px;
+}
+
+.ai-email-example p {
+    margin: 12px 0;
+}
+
+.ai-spam-result {
+    background-color: #e5f0ff;
+    color: #174b83;
+    padding: 15px;
+    border-radius: 8px;
+    margin: 20px 0;
+}
+
+
+/* How AI Works Diagram */
+
+.ai-diagram {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 12px;
+    margin: 30px auto;
+    padding: 25px;
+    background-color: #eaf2ff;
+    border-radius: 10px;
+    max-width: 650px;
+}
+
+.ai-diagram-box {
+    background-color: white;
+    border: 2px solid #2586d5;
+    border-radius: 10px;
+    padding: 20px;
+    width: 320px;
+    max-width: 100%;
+    text-align: center;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ai-diagram-box h3 {
+    color: #174b83;
+    margin-bottom: 8px;
+}
+
+.ai-diagram-box p {
+    margin: 0;
+}
+
+.ai-diagram-arrow {
+    color: #2586d5;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+
+/* Comparison Table */
+
+.ai-table-container {
+    max-width: 1000px;
+    margin: 35px auto;
+    overflow-x: auto;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.08);
+}
+
+.ai-comparison-table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: left;
+}
+
+.ai-comparison-table th {
+    background-color: #174b83;
+    color: white;
+    padding: 18px;
+}
+
+.ai-comparison-table td {
+    padding: 18px;
+    border-bottom: 1px solid #dce6f2;
+}
+
+.ai-comparison-table tbody tr:nth-child(even) {
+    background-color: #f4f8ff;
+}
+
+.ai-comparison-table tbody tr:hover {
+    background-color: #e5f0ff;
+}
+
+
+/* Conclusion */
+
+.ai-conclusion-box {
+    background-color: #e5f0ff;
+    border-left: 5px solid #2586d5;
+    padding: 25px;
+    border-radius: 8px;
+    max-width: 950px;
+    margin: 25px auto;
+    text-align: center;
+}
+
+.ai-conclusion-box p {
+    margin-bottom: 15px;
+}
+
+.ai-conclusion-box p:last-child {
+    margin-bottom: 0;
+}
+
+
+/* Student Information */
+
+.ai-student {
+    background-color: transparent;
+    text-align: center;
+}
+
+.ai-student h2 {
+    font-size: 32px;
+    color: #174b83;
+    margin-bottom: 30px;
+}
+
+.ai-student-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 850px;
+    margin: 0 auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.ai-student-card p {
+    font-size: 20px;
+    margin: 12px 0;
+    color: #26364a;
+}
+
+
+/* Responsive Design */
+
+@media (max-width: 768px) {
+
+    .ai-spam-step {
+        padding: 15px;
+    }
+
+    .ai-diagram {
+        padding: 15px;
+    }
+
+    .ai-diagram-box {
+        width: 100%;
+    }
+
+    .ai-comparison-table {
+        min-width: 550px;
+    }
+
+    .ai-student h2 {
+        font-size: 26px;
+    }
+
+    .ai-student-card {
+        padding: 25px 15px;
+    }
+
+    .ai-student-card p {
+        font-size: 17px;
+    }
+
+}
+/* Machine Learning Student Information */
+
+.ml-student {
+    background-color: transparent;
+    text-align: center;
+}
+
+.ml-student h2 {
+    font-size: 32px;
+    color: #174b83;
+    margin-bottom: 30px;
+}
+
+.ml-student-card {
+    background-color: white;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 850px;
+    margin: 0 auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+}
+
+.ml-student-card p {
+    font-size: 20px;
+    margin: 12px 0;
+    color: #26364a;
+}
+
+@media (max-width: 768px) {
+    .ml-student h2 {
+        font-size: 26px;
+    }
+
+    .ml-student-card {
+        padding: 25px 15px;
+    }
+
+    .ml-student-card p {
+        font-size: 17px;
+    }
+}
+
+
+/* ================================= */
+/* MEET OUR TEAM SECTION */
+/* ================================= */
+
+.team-section {
+    text-align: center;
+    background-color: transparent;
+}
+
+.team-section h2 {
+    color: #174b83;
+    font-size: 32px;
+    margin-bottom: 15px;
+}
+
+.team-intro {
+    font-size: 17px;
+    color: #52657a;
+    margin-bottom: 35px;
+}
+
+.team-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+    max-width: 1100px;
+    margin: 0 auto;
+}
+
+.team-card {
+    background-color: white;
+    padding: 30px 20px;
+    border-radius: 15px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.08);
+    transition: 0.3s;
+    border-bottom: 4px solid #2586d5;
+}
+
+.team-card:hover {
+    transform: translateY(-5px);
+}
+
+.team-number {
+    background-color: #e5f1ff;
+    color: #174b83;
+    width: 45px;
+    height: 45px;
+    line-height: 45px;
+    border-radius: 50%;
+    margin: 0 auto 18px;
+    font-weight: bold;
+}
+
+.team-card h3 {
+    color: #174b83;
+    font-size: 19px;
+    margin-bottom: 10px;
+}
+
+.team-card p {
+    color: #66788a;
+    font-size: 15px;
+}
+
+@media (max-width: 768px) {
+    .team-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 500px) {
+    .team-container {
+        grid-template-columns: 1fr;
+    }
+}

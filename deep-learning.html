@@ -1,0 +1,400 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Deep Learning</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav>
+        <h2>Deep Learning</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#neural-networks">Neural Networks</a></li>
+            <li><a href="#diagram">How It Works</a></li>
+            <li><a href="#applications">Applications</a></li>
+            <li><a href="#limitations">Limitations</a></li>
+            <li><a href="#programmer-role">Programmer's Role</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#references">References</a></li>
+        </ul>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <h1>Understanding Deep Learning</h1>
+
+        <p>
+            Deep Learning is a type of Machine Learning that uses neural
+            networks with multiple layers to learn from large amounts of data.
+        </p>
+
+        <a href="#about" class="hero-button">Explore Deep Learning</a>
+    </header>
+
+    <!-- About Section -->
+    <section id="about">
+        <h2>What is Deep Learning?</h2>
+
+        <p>
+            Deep Learning is a branch of Machine Learning that teaches
+            computers to learn by using artificial neural networks.
+            These networks are inspired by the way the human brain
+            processes information.
+        </p>
+
+        <p>
+            Deep Learning can recognize patterns, understand images,
+            process language, and make predictions. It is commonly used
+            in facial recognition, voice assistants, and self-driving cars.
+        </p>
+    </section>
+
+    <!-- Neural Networks -->
+    <section id="neural-networks">
+        <h2>Artificial Neural Networks</h2>
+
+        <p>
+            Neural networks are the main structure used in Deep Learning.
+            They contain connected units called neurons, which work
+            together to process information.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Input Layer</h3>
+                <p>
+                    Receives the information that the network needs
+                    to process, such as an image or a set of numbers.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Hidden Layers</h3>
+                <p>
+                    Process the information and discover patterns.
+                    Deep Learning networks can contain many hidden layers.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Output Layer</h3>
+                <p>
+                    Produces the final result, such as a prediction
+                    or classification.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Deep Learning Diagram -->
+    <section id="diagram">
+        <h2>How Does Deep Learning Work?</h2>
+
+        <p>
+            A neural network processes information through different
+            layers. Each layer helps the network learn more about the data.
+        </p>
+
+        <div class="dl-diagram">
+
+            <div class="dl-layer">
+                <h3>Input Layer</h3>
+
+                <div class="dl-neurons">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p>Receives the data</p>
+            </div>
+
+            <div class="dl-arrow">↓</div>
+
+            <div class="dl-layer">
+                <h3>Hidden Layer 1</h3>
+
+                <div class="dl-neurons">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p>Finds simple patterns</p>
+            </div>
+
+            <div class="dl-arrow">↓</div>
+
+            <div class="dl-layer">
+                <h3>Hidden Layer 2</h3>
+
+                <div class="dl-neurons">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+
+                <p>Finds more complex patterns</p>
+            </div>
+
+            <div class="dl-arrow">↓</div>
+
+            <div class="dl-layer">
+                <h3>Output Layer</h3>
+
+                <div class="dl-neurons">
+                    <span></span>
+                </div>
+
+                <p>Produces the final result</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Human Brain Comparison -->
+    <section>
+        <h2>Deep Learning and the Human Brain</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Human Brain</h3>
+                <p>
+                    The human brain uses biological neurons to receive
+                    information, process it, and respond.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Artificial Neural Network</h3>
+                <p>
+                    An artificial neural network uses mathematical
+                    calculations and connected artificial neurons
+                    to process information.
+                </p>
+            </div>
+
+        </div>
+
+        <p class="dl-note">
+            Artificial neural networks are inspired by the brain,
+            but they do not work exactly like a human brain.
+        </p>
+    </section>
+
+    <!-- Applications -->
+    <section id="applications">
+        <h2>Applications of Deep Learning</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Image Recognition</h3>
+                <p>
+                    Helps computers identify objects, people,
+                    and patterns in images.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Voice Assistants</h3>
+                <p>
+                    Helps systems understand spoken language
+                    and respond to voice commands.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Self-Driving Cars</h3>
+                <p>
+                    Helps vehicles recognize roads, signs,
+                    and surrounding objects.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Limitations -->
+    <section id="limitations">
+        <h2>Limitations of Deep Learning</h2>
+
+        <div class="cards">
+
+            <div class="card">
+                <h3>Large Amounts of Data</h3>
+                <p>
+                    Deep Learning usually needs large amounts
+                    of data to learn effectively.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>High Computing Power</h3>
+                <p>
+                    Training deep neural networks can require
+                    powerful computers and a lot of time.
+                </p>
+            </div>
+
+            <div class="card">
+                <h3>Limited Explainability</h3>
+                <p>
+                    It can be difficult to understand exactly
+                    how a complex neural network reaches a decision.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Programmer's Role -->
+    <section id="programmer-role">
+        <h2>What is the Programmer's Role?</h2>
+
+        <p>
+            In Deep Learning, programmers prepare data, choose or design
+            neural network structures, train models, test their performance,
+            and improve them when necessary.
+        </p>
+
+        <p>
+            Instead of writing every rule manually, programmers create
+            and train a model that learns patterns from examples.
+        </p>
+    </section>
+
+    <!-- Quiz -->
+    <section id="quiz">
+        <h2>Test Your Knowledge!</h2>
+
+        <div class="quiz-card">
+            <h3>Question 1</h3>
+            <p>What is the main structure used in Deep Learning?</p>
+
+            <label>
+                <input type="radio" name="dl1" value="a">
+                Decision trees
+            </label>
+
+            <label>
+                <input type="radio" name="dl1" value="b">
+                Neural networks
+            </label>
+
+            <label>
+                <input type="radio" name="dl1" value="c">
+                HTML elements
+            </label>
+
+            <button onclick="checkAnswer('dl1', 'b')">
+                Check Answer
+            </button>
+
+            <p id="dl1-result"></p>
+        </div>
+
+        <div class="quiz-card">
+            <h3>Question 2</h3>
+            <p>Which layer processes information between the input and output?</p>
+
+            <label>
+                <input type="radio" name="dl2" value="a">
+                Input layer
+            </label>
+
+            <label>
+                <input type="radio" name="dl2" value="b">
+                Output layer
+            </label>
+
+            <label>
+                <input type="radio" name="dl2" value="c">
+                Hidden layer
+            </label>
+
+            <button onclick="checkAnswer('dl2', 'c')">
+                Check Answer
+            </button>
+
+            <p id="dl2-result"></p>
+        </div>
+
+        <div class="quiz-card">
+            <h3>Question 3</h3>
+            <p>Which is an application of Deep Learning?</p>
+
+            <label>
+                <input type="radio" name="dl3" value="a">
+                Writing HTML
+            </label>
+
+            <label>
+                <input type="radio" name="dl3" value="b">
+                Image recognition
+            </label>
+
+            <label>
+                <input type="radio" name="dl3" value="c">
+                Creating folders
+            </label>
+
+            <button onclick="checkAnswer('dl3', 'b')">
+                Check Answer
+            </button>
+
+            <p id="dl3-result"></p>
+        </div>
+    </section>
+
+    <!-- References -->
+    <section id="references">
+        <h2>References</h2>
+
+        <div class="reference-list">
+
+            <div class="reference-item">
+                <h3>IBM</h3>
+                <p>Introduction to Deep Learning</p>
+                <a href="https://www.ibm.com/think/topics/deep-learning"
+                   target="_blank" rel="noopener noreferrer">Read More</a>
+            </div>
+
+            <div class="reference-item">
+                <h3>Google Cloud</h3>
+                <p>What is Deep Learning?</p>
+                <a href="https://cloud.google.com/discover/what-is-deep-learning"
+                   target="_blank" rel="noopener noreferrer">Read More</a>
+            </div>
+
+            <div class="reference-item">
+                <h3>MathWorks</h3>
+                <p>Deep Learning Overview</p>
+                <a href="https://www.mathworks.com/discovery/deep-learning.html"
+                   target="_blank" rel="noopener noreferrer">Read More</a>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>AI Technologies Project | Deep Learning</p>
+        <a href="index.html">Back to Home</a>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>

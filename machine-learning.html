@@ -1,0 +1,623 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Machine Learning | Project Three</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+    <nav>
+        <h2>Machine Learning</h2>
+
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="#about">About ML</a></li>
+            <li><a href="#types">Types</a></li>
+            <li><a href="#spam">Spam Detection</a></li>
+            <li><a href="#quality">Data Quality</a></li>
+            <li><a href="#quiz">Quiz</a></li>
+            <li><a href="#references">References</a></li>
+        </ul>
+    </nav>
+
+
+    <!-- Hero Section -->
+    <header id="home" class="hero">
+
+        <h1>Understanding Machine Learning</h1>
+
+        <p>
+            How computers learn from data and make predictions.
+        </p>
+
+        <a href="#about" class="hero-button">
+            Explore More
+        </a>
+
+    </header>
+
+
+    <!-- About Machine Learning -->
+    <section id="about">
+
+        <h2>What is Machine Learning?</h2>
+
+        <p>
+            Machine Learning (ML) is a part of Artificial Intelligence
+            that allows computers to learn from data and improve their
+            performance without being directly programmed for every task.
+        </p>
+
+        <p>
+            Instead of writing every rule manually, programmers provide
+            data and create a model that learns patterns from that data.
+        </p>
+
+    </section>
+
+
+    <!-- Types of Machine Learning -->
+    <section id="types">
+
+        <h2>Types of Machine Learning</h2>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Supervised Learning</h3>
+
+                <p>
+                    The model learns from labeled data. This means that
+                    each example already has a correct answer.
+                </p>
+
+                <p>
+                    <strong>Example:</strong> Emails labeled as Spam
+                    or Not Spam.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Unsupervised Learning</h3>
+
+                <p>
+                    The model learns from data without labeled answers.
+                    It tries to discover patterns and groups by itself.
+                </p>
+
+                <p>
+                    <strong>Example:</strong> Grouping emails based on
+                    similar characteristics.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Spam Detection -->
+    <section id="spam">
+
+        <h2>How Does ML Detect Spam Emails?</h2>
+
+        <p>
+            A supervised machine learning model goes through several
+            stages before it can classify new emails.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <span class="step-number">01</span>
+
+                <h3>Data Collection</h3>
+
+                <p>
+                    Collecting a large number of spam and normal
+                    emails to use as examples.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <span class="step-number">02</span>
+
+                <h3>Data Labeling</h3>
+
+                <p>
+                    Labeling each email as Spam or Not Spam so
+                    the model knows the correct answers.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <span class="step-number">03</span>
+
+                <h3>Model Training</h3>
+
+                <p>
+                    The computer analyzes the labeled training
+                    emails and learns patterns that help identify spam.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <span class="step-number">04</span>
+
+                <h3>Model Testing</h3>
+
+                <p>
+                    Testing the model with separate emails it has
+                    not seen before to evaluate its performance.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <!-- Training and Testing Data -->
+        <h3 class="subheading">Training Data vs. Testing Data</h3>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Training Data</h3>
+
+                <p>
+                    The data used to teach the model and help it
+                    recognize patterns.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Testing Data</h3>
+
+                <p>
+                    Separate data used to check how well the model
+                    works on emails it has not seen before.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Programmer's Role -->
+    <section id="programmer">
+
+        <h2>What Does the Programmer Do?</h2>
+
+        <p>
+            In machine learning, the programmer does not write every
+            rule that the computer follows. Instead, the programmer
+            prepares the data, chooses and trains a model, tests its
+            performance, and improves it when needed.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Prepare the Data</h3>
+
+                <p>
+                    Collect, organize, and label emails so the model
+                    has useful examples to learn from.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Train the Model</h3>
+
+                <p>
+                    Choose a suitable learning method and use the
+                    training data to help the model learn patterns.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Test and Improve</h3>
+
+                <p>
+                    Evaluate the model using separate data and make
+                    improvements if its predictions are inaccurate.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Data Quality -->
+    <section id="quality">
+
+        <h2>Why is Data Quality Important?</h2>
+
+        <p>
+            The quality of the labeled data affects how accurately
+            a machine learning model can classify emails.
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+
+                <h3>Accurate Labels</h3>
+
+                <p>
+                    Correct labels help the model learn the right
+                    patterns and make better predictions.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Incorrect Labels</h3>
+
+                <p>
+                    Wrong labels can confuse the model and lead
+                    to incorrect predictions.
+                </p>
+
+            </div>
+
+
+            <div class="card">
+
+                <h3>Incomplete Data</h3>
+
+                <p>
+                    Missing or limited examples may prevent the
+                    model from learning enough patterns.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="example">
+
+            <h3>Example</h3>
+
+            <p>
+                If an email saying "You won a free prize!" is labeled
+                as "Not Spam", the model may learn the wrong pattern.
+                This can reduce its accuracy.
+            </p>
+
+        </div>
+
+    </section>
+
+
+    <!-- Machine Learning Process Diagram -->
+    <section id="diagram">
+
+        <h2>Machine Learning Process Diagram</h2>
+
+        <p>
+            This diagram shows how data is collected, divided into
+            training and testing data, and used to build and evaluate
+            a machine learning model.
+        </p>
+
+
+        <div class="diagram">
+
+            <div class="diagram-box">
+
+                <h3>Collect and Label Emails</h3>
+
+                <p>Prepare emails with correct labels.</p>
+
+            </div>
+
+
+            <div class="arrow">↓</div>
+
+
+            <div class="diagram-box">
+
+                <h3>Split the Data</h3>
+
+                <p>
+                    Divide the emails into two separate groups.
+                </p>
+
+            </div>
+
+
+            <div class="arrow">↓</div>
+
+
+            <div class="data-split">
+
+                <div class="diagram-box training-box">
+
+                    <h3>Training Data</h3>
+
+                    <p>Used to teach the model.</p>
+
+                    <div class="arrow">↓</div>
+
+                    <h3>Train the Model</h3>
+
+                    <p>
+                        The model learns patterns from the emails.
+                    </p>
+
+                </div>
+
+
+                <div class="diagram-box testing-box">
+
+                    <h3>Testing Data</h3>
+
+                    <p>Kept separate from the training data.</p>
+
+                    <div class="arrow">↓</div>
+
+                    <h3>Evaluate the Model</h3>
+
+                    <p>
+                        Check how accurately the model classifies emails.
+                    </p>
+
+                </div>
+
+            </div>
+
+
+            <div class="arrow">↓</div>
+
+
+            <div class="diagram-box">
+
+                <h3>Classify New Emails</h3>
+
+                <p>
+                    After evaluation, the model can be used to
+                    classify new emails as Spam or Not Spam.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <p class="diagram-note">
+            Note: The testing data is not used to train the model.
+            It is used only to evaluate its performance.
+        </p>
+
+    </section>
+
+
+    <!-- Real Life Example -->
+    <section id="example">
+
+        <h2>Real-Life Example</h2>
+
+        <p>
+            Email services use machine learning to detect unwanted
+            messages. When a new email arrives, the model examines
+            its patterns and predicts whether it is Spam or Not Spam.
+        </p>
+
+    </section>
+
+
+    <!-- Quiz -->
+    <section id="quiz">
+
+        <h2>Test Your Knowledge!</h2>
+
+
+        <div class="quiz-card">
+
+            <h3>Question 1: What does ML learn from?</h3>
+
+            <label>
+                <input type="radio" name="q1" value="a">
+                Only written instructions
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="b">
+                Data and patterns
+            </label>
+
+            <label>
+                <input type="radio" name="q1" value="c">
+                Nothing
+            </label>
+
+            <button onclick="checkAnswer('q1', 'b')">
+                Check Answer
+            </button>
+
+            <p id="q1-result"></p>
+
+        </div>
+
+
+        <div class="quiz-card">
+
+            <h3>Question 2: What is supervised learning?</h3>
+
+            <label>
+                <input type="radio" name="q2" value="a">
+                Learning from labeled data
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="b">
+                Learning without data
+            </label>
+
+            <label>
+                <input type="radio" name="q2" value="c">
+                Learning without examples
+            </label>
+
+            <button onclick="checkAnswer('q2', 'a')">
+                Check Answer
+            </button>
+
+            <p id="q2-result"></p>
+
+        </div>
+
+
+        <div class="quiz-card">
+
+            <h3>Question 3: Why is data quality important?</h3>
+
+            <label>
+                <input type="radio" name="q3" value="a">
+                It changes the computer's appearance
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="b">
+                It affects the model's accuracy
+            </label>
+
+            <label>
+                <input type="radio" name="q3" value="c">
+                It makes data unnecessary
+            </label>
+
+            <button onclick="checkAnswer('q3', 'b')">
+                Check Answer
+            </button>
+
+            <p id="q3-result"></p>
+
+        </div>
+
+    </section>
+
+
+    <!-- References -->
+    <section id="references">
+
+        <h2>References</h2>
+
+        <p>
+            These reliable sources helped us understand
+            Machine Learning and its different types.
+        </p>
+
+
+        <div class="reference-list">
+
+            <div class="reference-item">
+
+                <h3>Google Machine Learning Crash Course</h3>
+
+                <p>
+                    A learning resource explaining the basics
+                    of machine learning.
+                </p>
+
+                <a href="https://developers.google.com/machine-learning/crash-course"
+                   target="_blank">
+                    Visit Website →
+                </a>
+
+            </div>
+
+
+            <div class="reference-item">
+
+                <h3>IBM – Supervised Learning</h3>
+
+                <p>
+                    Explains how models learn from labeled data.
+                </p>
+
+                <a href="https://www.ibm.com/think/topics/supervised-learning"
+                   target="_blank">
+                    Visit Website →
+                </a>
+
+            </div>
+
+
+            <div class="reference-item">
+
+                <h3>IBM – Unsupervised Learning</h3>
+
+                <p>
+                    Explains how models discover patterns
+                    in unlabeled data.
+                </p>
+
+                <a href="https://www.ibm.com/think/topics/unsupervised-learning"
+                   target="_blank">
+                    Visit Website →
+                </a>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            Programming Project Three | Machine Learning
+        </p>
+
+    </footer>
+
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
